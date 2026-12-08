@@ -2,8 +2,6 @@
 
 Canvas-based device fingerprinting with a Node.js web application, a Python ML inference service, and MongoDB. The repository documents the implementation that accompanied my Master's thesis in Applied Computer Science with a focus on network security.
 
-`README_EN.md` contains the English version of this overview.
-
 ## Scope
 
 IDentify explores whether browser-generated canvas fingerprints can be combined with machine learning to support user recognition. The repository includes:
@@ -23,7 +21,6 @@ IDentify/
 |  |- SWAT_auth/           Model training scripts and legacy experiments
 |- ml/                     Notebook-based research and ML setup
 |  |- notebooks/current/   Current notebooks
-|  |- notebooks/archived/  Historical experiments kept for reference
 |- Database/               Database-related legacy scripts
 |- docs/                   Installation notes and thesis documents
 |- Scripts/                Helper scripts
@@ -80,19 +77,13 @@ By default, the repository does not require committed certificates. HTTPS is onl
 ## Thesis Material
 
 The following thesis documents are included for reference:
-- [IEEE version](./docs/Documents/M_Sc_IDentify_IEEEF_LionWitte_675382.pdf)
-- [Article version](./docs/Documents/M_Sc_IDentify_ArticleF_LionWitte_675382.pdf)
+- [IEEE version](./docs/Documents/IDentify_IEEE.pdf)
+- [Article version](./docs/Documents/IDentify_Artikel.pdf)
 
-## Notes on Research Code
+## Research Code
 
-This repository contains both application code and research artefacts. Historical notebooks are intentionally retained to document the evolution of the thesis work, but they should be treated as research material rather than production-ready modules.
-
-## Security and Publishing Notes
-
-Before publishing or mirroring the repository:
-- do not commit `.env` files, certificates, model artefacts, or generated datasets
-- rotate any credentials or certificates that were previously stored in the repository
-- review Git history for sensitive files, because removing a file from the current tree does not remove it from past commits
+The notebooks in `ml/notebooks/current/` are research material from the evaluation phase, not production modules.
+Earlier experiments were removed from the current tree; they remain in the Git history.
 
 ## Additional Documentation
 
